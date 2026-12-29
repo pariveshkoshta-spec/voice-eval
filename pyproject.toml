@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
-authors = [{ name = "Abhishek Singh Kushwah" }]
+authors = [{ name = "Parivesh Koshta" }]
 keywords = [
   "voice-ai",
   "voice-agents",
@@ -35,10 +35,10 @@ classifiers = [
 dependencies = ["fastapi>=0.110", "pydantic>=2", "PyYAML>=6", "uvicorn>=0.29"]
 
 [project.urls]
-Homepage = "https://github.com/rand0wn/voice-eval"
-Documentation = "https://github.com/rand0wn/voice-eval#readme"
-Repository = "https://github.com/rand0wn/voice-eval.git"
-Issues = "https://github.com/rand0wn/voice-eval/issues"
+Homepage = "https://github.com/pariveshkoshta-spec/voice-eval"
+Documentation = "https://github.com/pariveshkoshta-spec/voice-eval#readme"
+Repository = "https://github.com/pariveshkoshta-spec/voice-eval.git"
+Issues = "https://github.com/ranpariveshkoshta-specd0wn/voice-eval/issues"
 
 [project.optional-dependencies]
 dev = ["httpx>=0.27", "pytest>=8"]
